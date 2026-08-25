@@ -133,7 +133,7 @@ Dashboard totals and category summaries will be calculated from expense records 
 
 ## Deployment Approach
 
-- Build the static SPA with `npm run build` and deploy the `dist/` output to Vercel 
+- Build the static SPA with `npm run build` and deploy the `dist/` output to Vercel. The current production URL is `https://cashew-expensemanager.vercel.app`.
 - Configure SPA fallback rewrites if route-based navigation is used.
 - Run lint, typecheck, and focused tests in CI before deployment.
 - Use a preview deployment for the MVP and promote the tested build to production.

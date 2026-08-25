@@ -80,7 +80,11 @@ https://github.com/Yaman75-code/Cashew_ExpenseManager
 
 ## Live Application URL
 
-A public production deployment has not been configured yet. The application can currently be run locally at:
+A public production deployment is available at:
+
+https://cashew-expensemanager.vercel.app
+
+For local development, use:
 
 http://127.0.0.1:5173/
 
